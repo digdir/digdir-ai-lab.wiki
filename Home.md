@@ -16,4 +16,4 @@ This wiki will serve as a starting point for developers to share their own exper
 
 ## Blog
 
-A space for sharing struggles and learnings, tips and links, free form content of all sorts related to generative AI. 
+[Our space](https://github.com/Altinn/ai/wiki/Blog) for sharing struggles and learnings, tips and links, free form content of all sorts related to generative AI. 
