@@ -13,3 +13,7 @@ This wiki will serve as a starting point for developers to share their own exper
 2. Facilitate open communication related to challenges and opportunities.
 
 3. Contribute to safe and effective adoption of both proven and experimental techniques with Artificial Intelligence.
+
+## Blog
+
+A space for sharing struggles and learnings, tips and links, free form content of all sorts related to generative AI. 
