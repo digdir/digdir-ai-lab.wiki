@@ -1,5 +1,3 @@
-This blog post is three days late. But I have to 
-
 You know the feeling, something isn't quite right. The seller said it was amazing, it would work perfectly, out of the box. But now that you have packed it out and powered it up, your new gadget just doesn't live up to the hype.
 
 That was the feeling I had after using our first implementation of a chat bot. Trained on our documentation with everything in a nice FAISS vector database and the powerful GPT-4 to magically convert similarity scored embeddings into useful, scenario specific advice. Instead, it kept saying "The information provided does not specifically relate to ..."
