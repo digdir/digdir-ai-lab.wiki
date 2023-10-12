@@ -18,6 +18,8 @@ As I read the following section, I realized what was wrong.
 
 > Query-Document Mismatch: This model assumes that query embedding and the content embedding are similar in the embedding space, which is not always true based on the text you're trying to search over. Only using queries that are semantically similar to the content is a huge limitation!
 
-So we don't get to through away ALL of our old tools, it turns out. Old fashioned text indexes still have a roll to play in this flow. 
+So it turns out that, even though Generative AI brings a lot of new things to the table, we don't get to through away ALL of our old tools.
+
+Old fashioned text indexes still have a roll to play in this flow. 
 
 So now we just need a usable index over our documentation, how hard can that be?
