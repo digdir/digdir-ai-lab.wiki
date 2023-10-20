@@ -16,4 +16,4 @@ This wiki will serve as a starting point for developers to share their own exper
 
 ## Blog
 
-[Our space](https://github.com/Altinn/ai/wiki/Blog) for sharing struggles and learnings, tips and links, free form content of all sorts related to generative AI. 
+[Follow along](https://mango-sand-0c39e9803.4.azurestaticapps.net/) as we explore the latest techniques in Generative AI and create practical applications that save time.
